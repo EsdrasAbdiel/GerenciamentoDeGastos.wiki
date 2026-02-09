@@ -8,7 +8,7 @@ Comando: `npm run build:prod -- --base-href /GerenciamentoDeGastos/`
 
 ### Segunda Etapa
 
-Vai ser gerado arquivos e pastas dentro da pasta /docs, deve se selecionar todos os arquivos, exceto aqueles que já estão na raiz da pasta docs e colar na raiz da pasta, igual na imagem abaixo:
+Vai ser gerado arquivos e a pasta /browser dentro da pasta /docs, deve se selecionar todos os arquivos, exceto aqueles que já estão na raiz da pasta docs e colar na raiz da pasta e excluir a pasta /browser estando vazia.
 
 <img width="323" height="236" alt="image" src="https://github.com/user-attachments/assets/bb2fba76-193e-4b35-8e19-4251f943980b" />
 
