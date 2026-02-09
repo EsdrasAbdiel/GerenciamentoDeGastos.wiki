@@ -1,4 +1,4 @@
-# Descrição do Desenvolvimento WEB
+# Descrição do Desenvolvimento Gerenciamento de Gastos
 
 Como problematica utilizei meu dia-a-dia, em quanto tenho rotina bem puxada as vezes com pouco tempo de anotar, algumas despesas e tentar lembrar o quanto tinha recebido no mês, sempre utilizava o Excel para fazer os registros dos meus gastos.
 
