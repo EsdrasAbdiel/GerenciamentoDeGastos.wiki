@@ -14,5 +14,8 @@ Vai ser gerado arquivos e a pasta /browser dentro da pasta /docs, deve se seleci
 
 ### Terceira Etapa
 
-Após completar a segunda etapa, apenas faça o commit e atualize a branch. 
+Após completar a segunda etapa, apenas faça o commit e atualize a branch.
+
+<img width="1119" height="214" alt="image" src="https://github.com/user-attachments/assets/97e8c73b-d8de-4664-9016-4954b89e4d2a" />
+
 Faça um PR da pre-production -> production
